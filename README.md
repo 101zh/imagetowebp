@@ -30,6 +30,7 @@ Rather than cloning this repository, this tool can be installed using `pipx` and
 1. Install Python version 3.14 or greater from [https://www.python.org/downloads/](https://www.python.org/downloads/) or through the command line.
 2. Install git from here [https://git-scm.com/install/](https://git-scm.com/install/)
 3. Use pip to install pipx and use pipx to install imagetowebp.
+4. **If you are attempting to install the MVP**, use the following link for install `git+https://github.com/101zh/imagetowebp.git@d9e4d037f9bc715e7fca5475a42eeff815abb703`
 
 ### Windows
 
