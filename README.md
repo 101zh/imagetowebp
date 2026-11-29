@@ -4,7 +4,7 @@ A CLI tool that helps you convert images files to the .webp format.
 
 ## The Problem
 
-When making websites, it is good to add images because the add a bit of life to the website. However, most image formats are not optimized for the web and take a long time to load. This project aims to solve this problem by creating a cli tool that converts image files to the .webp format, which is optimized for websites.
+When making websites, it is good to add images because they add a bit of life to the website. However, most image formats are not optimized for the web and take a long time to load. This project aims to solve this problem by creating a cli tool that converts image files to the .webp format, which is optimized for websites.
 
 ## How it works
 
@@ -28,7 +28,7 @@ When making websites, it is good to add images because the add a bit of life to 
 Rather than cloning this repository, this tool can be installed using `pipx` and ran directly through the command line.
 
 1. Install Python version 3.14 or greater from [https://www.python.org/downloads/](https://www.python.org/downloads/) or through the command line.
-2. Install git from here [https://git-scm.com/install/](https://git-scm.com/install/)
+2. Install git from [https://git-scm.com/install/](https://git-scm.com/install/)
 3. Use pip to install pipx and use pipx to install imagetowebp.
 4. **If you are attempting to install the MVP**, use the following link for install `git+https://github.com/101zh/imagetowebp.git@d9e4d037f9bc715e7fca5475a42eeff815abb703`
 
@@ -103,6 +103,17 @@ All Done!
 
 4. There are other flags that can be used to alter the how the processing of image files is done, which can be seen by using `imagetowebp -h`
 
+## How to Clone and Setup the Project
+
+1. Install Python version 3.14 or greater from [https://www.python.org/downloads/](https://www.python.org/downloads/) or through the command line.
+2. Install git from [https://git-scm.com/install/](https://git-scm.com/install/)
+3. Install uv package manager from [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/)
+4. Run `git clone https://github.com/101zh/imagetowebp.git` in the desired directory to clone this repository
+5. Run `uv sync` in the home directory of this project to update dependencies needed for the project
+6. Use `uv run imagetowebp` to test the tool
+7. It is recommended to use VS Code, installing the recommended python extensions, to have the terminal automatically using the python virtual environment
+   - However, this is not required
+
 ## Roadmap
 
 - [x] Make tool installable through pip and available on PATH
@@ -111,7 +122,7 @@ All Done!
 - [x] Error handling for invalid files or arguments
 - [x] Add quality and lossless options for conversion
 - [x] Support for .jpg, .png, and .gif
-- [x] Use multithreading to process a directory of image files
+- [x] Use multi-threading to process a directory of image files
 - [ ] Add conversion of image files to other types
 
 ## Demo
